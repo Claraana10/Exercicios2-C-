@@ -1,0 +1,27 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite a capacidade do tanque (litros): ");
+            double capacidade = double.Parse(Console.ReadLine());
+
+            Console.Write("Digite a quantidade atual de combustível (litros): ");
+            double atual = double.Parse(Console.ReadLine());
+
+            bool precisa = Funcoes.PrecisaAbastecer(capacidade, atual);
+
+            if (precisa)
+            {
+                Console.WriteLine("O carro deve ser reabastecido.");
+            }
+            else
+            {
+                Console.WriteLine("Ainda não é necessário abastecer.");
+            }
+        }
+    }
+}

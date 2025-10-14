@@ -1,0 +1,23 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite o salário base: ");
+            double salarioBase = double.Parse(Console.ReadLine());
+
+            Console.Write("Digite o bônus mensal (%) : ");
+            double bonus = double.Parse(Console.ReadLine());
+
+            Console.Write("Digite o total de descontos (R$): ");
+            double descontos = double.Parse(Console.ReadLine());
+
+            double salarioLiquido = Funcoes.CalcularSalarioLiquido(salarioBase, bonus, descontos);
+
+            Console.WriteLine($"O salário líquido do funcionário é R$ {salarioLiquido:F2}");
+        }
+    }
+}

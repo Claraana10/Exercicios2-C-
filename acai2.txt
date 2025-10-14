@@ -1,0 +1,23 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite a quantidade de açaís pequenos: ");
+            int qtdPequeno = int.Parse(Console.ReadLine());
+
+            Console.Write("Digite a quantidade de açaís médios: ");
+            int qtdMedio = int.Parse(Console.ReadLine());
+
+            Console.Write("Digite a quantidade de açaís grandes: ");
+            int qtdGrande = int.Parse(Console.ReadLine());
+
+            double total = Funcoes.CalcularTotalAcai(qtdPequeno, qtdMedio, qtdGrande);
+
+            Console.WriteLine($"O total da venda é R$ {total:F2}");
+        }
+    }
+}

@@ -1,0 +1,36 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Retângulo 1:");
+            Console.Write("Digite a base: ");
+            double base1 = double.Parse(Console.ReadLine());
+            Console.Write("Digite a altura: ");
+            double altura1 = double.Parse(Console.ReadLine());
+
+            Console.WriteLine("Retângulo 2:");
+            Console.Write("Digite a base: ");
+            double base2 = double.Parse(Console.ReadLine());
+            Console.Write("Digite a altura: ");
+            double altura2 = double.Parse(Console.ReadLine());
+
+            double area1 = Funcoes.CalcularArea(base1, altura1);
+            double area2 = Funcoes.CalcularArea(base2, altura2);
+
+            bool mesmaArea = Funcoes.MesmaArea(area1, area2);
+
+            if (mesmaArea)
+            {
+                Console.WriteLine("Os retângulos possuem a mesma área.");
+            }
+            else
+            {
+                Console.WriteLine("Os retângulos não possuem a mesma área.");
+            }
+        }
+    }
+}

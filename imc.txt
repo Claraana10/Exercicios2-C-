@@ -1,0 +1,30 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite o peso (kg): ");
+            double peso = double.Parse(Console.ReadLine());
+
+            Console.Write("Digite a altura (m): ");
+            double altura = double.Parse(Console.ReadLine());
+
+            double imc = Funcoes.CalcularIMC(peso, altura);
+            bool acimaPeso = Funcoes.EstaAcimaDoPesoIdeal(imc);
+
+            Console.WriteLine($"IMC: {imc:F2}");
+
+            if (acimaPeso)
+            {
+                Console.WriteLine("A pessoa está acima do peso ideal.");
+            }
+            else
+            {
+                Console.WriteLine("A pessoa está dentro do peso ideal.");
+            }
+        }
+    }
+}

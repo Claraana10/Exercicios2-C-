@@ -1,0 +1,24 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite a temperatura da pessoa (°C): ");
+            double temperatura = double.Parse(Console.ReadLine());
+
+            bool febre = Funcoes.EstaComFebre(temperatura);
+
+            if (febre)
+            {
+                Console.WriteLine("A pessoa está com febre.");
+            }
+            else
+            {
+                Console.WriteLine("A pessoa não está com febre.");
+            }
+        }
+    }
+}

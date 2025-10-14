@@ -1,0 +1,17 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite o valor em kg: ");
+            double kg = double.Parse(Console.ReadLine());
+
+            double gramas = Funcoes.ConverterKgParaGramas(kg);
+
+            Console.WriteLine($"{kg} kg equivalem a {gramas} g");
+        }
+    }
+}

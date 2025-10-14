@@ -1,0 +1,25 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Pergunta: Qual é o personagem de Friends que trabalha com TI?");
+            Console.Write("Resposta: ");
+            string respostaUsuario = Console.ReadLine();
+
+            bool correta = Funcoes.RespostaCorreta(respostaUsuario);
+
+            if (correta)
+            {
+                Console.WriteLine("Parabéns! Você acertou.");
+            }
+            else
+            {
+                Console.WriteLine("Resposta incorreta. A resposta correta é: Ross.");
+            }
+        }
+    }
+}

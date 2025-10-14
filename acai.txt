@@ -1,0 +1,17 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite a quantidade de açaís comprados: ");
+            int quantidade = int.Parse(Console.ReadLine());
+
+            double total = Funcoes.CalcularTotalAcai(quantidade);
+
+            Console.WriteLine($"O total da venda é R$ {total:F2}");
+        }
+    }
+}

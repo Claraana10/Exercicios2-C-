@@ -1,0 +1,17 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite o valor em reais: ");
+            double reais = double.Parse(Console.ReadLine());
+
+            double dolares = Funcoes.ConverterReaisParaDolar(reais);
+
+            Console.WriteLine($"{reais:F2} R$ equivalem a {dolares:F2} US$");
+        }
+    }
+}

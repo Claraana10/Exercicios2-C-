@@ -1,0 +1,23 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite o nome do livro: ");
+            string nomeLivro = Console.ReadLine();
+
+            Console.Write("Digite o total de páginas: ");
+            int totalPaginas = int.Parse(Console.ReadLine());
+
+            Console.Write("Digite o tempo de leitura por página (segundos): ");
+            int tempoPorPagina = int.Parse(Console.ReadLine());
+
+            int tempoTotalSegundos = Funcoes.CalcularTempoLeitura(totalPaginas, tempoPorPagina);
+
+            Console.WriteLine($"O livro \"{nomeLivro}\" será lido em {tempoTotalSegundos} segundos.");
+        }
+    }
+}

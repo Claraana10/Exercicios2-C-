@@ -1,0 +1,20 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Digite o valor da compra: ");
+            double valorCompra = double.Parse(Console.ReadLine());
+
+            Console.Write("Digite a porcentagem de desconto: ");
+            double porcentagemDesconto = double.Parse(Console.ReadLine());
+
+            double total = Funcoes.CalcularValorFinal2(valorCompra, porcentagemDesconto);
+
+            Console.WriteLine($"Compra finalizada! O total é de R$ {total:F2}");
+        }
+    }
+}

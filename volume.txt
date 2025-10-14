@@ -1,0 +1,39 @@
+using System;
+
+namespace Projeto
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Cilindro 1:");
+            Console.Write("Digite o diâmetro: ");
+            double diametro1 = double.Parse(Console.ReadLine());
+            Console.Write("Digite a altura: ");
+            double altura1 = double.Parse(Console.ReadLine());
+
+            Console.WriteLine("Cilindro 2:");
+            Console.Write("Digite o diâmetro: ");
+            double diametro2 = double.Parse(Console.ReadLine());
+            Console.Write("Digite a altura: ");
+            double altura2 = double.Parse(Console.ReadLine());
+
+            double volume1 = Funcoes.CalcularVolumeCilindro(diametro1, altura1);
+            double volume2 = Funcoes.CalcularVolumeCilindro(diametro2, altura2);
+
+            bool cabe = Funcoes.CabeNoOutroCilindro(volume1, volume2);
+
+            Console.WriteLine($"Volume do cilindro 1: {volume1:F2}");
+            Console.WriteLine($"Volume do cilindro 2: {volume2:F2}");
+
+            if (cabe)
+            {
+                Console.WriteLine("O volume do cilindro 1 pode ser transferido para o cilindro 2.");
+            }
+            else
+            {
+                Console.WriteLine("O volume do cilindro 1 NÃO pode ser transferido para o cilindro 2.");
+            }
+        }
+    }
+}
